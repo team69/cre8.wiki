@@ -1,0 +1,1 @@
+hi, it's a main developer of cre8 messenger, it's the my main prolect(startupp) and i want to do it for people who want a good messenger without bugs and other bad thinks, other startuppers who want to create future with us you can join for us, we need designers, coders and all people who wants to help
